@@ -1,0 +1,45 @@
+01-overview.png:
+  en: Compare the same switch in the Classic view and on a Cisco Catalyst panel with traffic graphs.
+  cs: Porovnejte stejný switch v klasickém zobrazení a na panelu Cisco Catalyst s grafy provozu.
+02-faceplate.png:
+  en: Find a connected device by its port label and check the link speed and status.
+  cs: Podle popisku portu najdete připojené zařízení a ověříte stav a rychlost linky.
+03-catalyst.png:
+  en: Check traffic and port alerts on a Cisco Catalyst C9200L with 24 access ports and four uplinks.
+  cs: Na panelu Cisco Catalyst C9200L vidíte provoz i upozornění na 24 přístupových portech a čtyřech uplincích.
+04-port-panel.png:
+  en: Check RX and TX history, error counters and the active alert on port Gi1/0/9.
+  cs: V detailu portu Gi1/0/9 vidíte historii RX a TX, počty chyb a aktivní upozornění.
+05-designer.png:
+  en: Adjust port groups and indicators in the panel designer and preview the result with sample traffic.
+  cs: V návrháři upravíte skupiny portů i kontrolky a výsledek si ověříte na ukázkovém provozu.
+06-settings.png:
+  en: Choose a host, select the details to show on each port and set the traffic history period.
+  cs: Vyberte hosta, údaje zobrazované na portech a časové období pro grafy provozu.
+07-models-cisco.png:
+  en: The C9200L reports four problems. Compare its display and uplink positions with the healthy C9300L, 2960 and 2960X.
+  cs: C9200L hlásí čtyři problémy. Porovnejte jeho displej a polohu uplinků s modely C9300L, 2960 a 2960X, které jsou v pořádku.
+08-models-unifi.png:
+  en: The USW-16-POE reports a failed link on port 12 and high CPU usage. Both larger UniFi switches are healthy.
+  cs: USW-16-POE hlásí výpadek linky na portu 12 a vysoké vytížení CPU. Oba větší přepínače UniFi jsou v pořádku.
+09-models-aruba-fortinet.png:
+  en: The two Aruba switches are healthy. The FortiSwitch reports a high error rate on port 8 even though its link is up.
+  cs: Oba přepínače Aruba jsou v pořádku. FortiSwitch hlásí vysokou chybovost na portu 8, i když linka běží.
+10-models-mikrotik-dell.png:
+  en: Compare the uplink groups on the MikroTik CRS326 and CRS354 with the Dell N1548 stack indicator and ports.
+  cs: Prohlédněte si skupiny uplinků na MikroTik CRS326 a CRS354 a ukazatel čísla člena stacku na Dell N1548.
+11-models-tplink-dlink.png:
+  en: Compare the JetStream indicator matrix, the Omada port layout and the paired copper and fibre ports on the D-Link.
+  cs: Porovnejte kontrolky na TP-Link JetStream, rozmístění portů na Omada a dvojice metalických a optických portů na D-Linku.
+12-models-compact.png:
+  en: The Juniper EX2300-C reports two failed links and a high error rate on port 10. Both NETGEAR switches are healthy.
+  cs: Juniper EX2300-C hlásí dva výpadky linek a vysokou chybovost na portu 10. Oba přepínače NETGEAR jsou v pořádku.
+13-dashboard-healthy.png:
+  en: Click port 7 on the Cisco switch to check the gate camera’s link speed and three hours of RX and TX traffic.
+  cs: Kliknutím na port 7 na switchi Cisco ověříte rychlost linky ke kameře u brány a provoz RX a TX za poslední tři hodiny.
+14-dashboard-alert.png:
+  en: Port 9 is up, but Zabbix reports a high error rate. Open the problem directly below the traffic graph.
+  cs: Linka na portu 9 běží, ale Zabbix hlásí vysokou chybovost. Přímo pod grafem provozu můžete otevřít detail problému.
+15-device-summary.png:
+  en: Hover over the 4 on the Cisco panel to see two failed links, a high error rate on port 9 and high CPU usage. The three disabled ports do not add to the count.
+  cs: Po najetí na číslo 4 u Cisca uvidíte dva výpadky linek, vysokou chybovost portu 9 a vysoké vytížení CPU. Tři vypnuté porty se do součtu nezapočítaly.
